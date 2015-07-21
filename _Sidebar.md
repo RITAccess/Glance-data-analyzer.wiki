@@ -4,7 +4,7 @@
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Editing-Data">III. Editing Data</a>
 
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#iv-saving-data">IV. Saving Data</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Saving-Data">IV. Saving Data</a>
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#vi-data-sonification">VI. Data Sonification</a>
 
