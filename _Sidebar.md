@@ -10,5 +10,5 @@
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Advanced-Playback-Options">VI. Advanced Playback Options</a>
 
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#vii-changing-colors">VII. Changing Colors</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Changing-Colors">VII. Changing Colors</a>
 
