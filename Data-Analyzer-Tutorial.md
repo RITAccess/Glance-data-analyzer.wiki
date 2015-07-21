@@ -1,20 +1,23 @@
-### I. Getting Started
+### I. Navigation
+
+
+### II. Getting Started
 
 
 
-### II. Editing Data
+### III. Editing Data
 
 
 
-### III. Saving Data
+### IV. Saving Data
 
 
 
-### IV. Data Sonification
+### VI. Data Sonification
 
 
 
-### VI. Changing Colors
+### VII. Changing Colors
 
 
 
