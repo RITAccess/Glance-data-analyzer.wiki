@@ -2,7 +2,7 @@
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Getting-Started">II. Getting Started</a>
 
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#iii-editing-data">III. Editing Data</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Editing-Data">III. Editing Data</a>
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#iv-saving-data">IV. Saving Data</a>
 
