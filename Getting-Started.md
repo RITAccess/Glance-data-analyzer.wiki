@@ -2,7 +2,7 @@
    1. Navigate to and click the “Load CSV” button
    2. Use the file browser menu to select a .csv file to upload (_can only load a .csv file_)
    3. A new menu should appear prompting you to choose a graph type.
-   4. _At this point, if you decide you have uploaded an incorrect file, click the “Cancel” butto_n
+   4. _At this point, if you decide you have uploaded an incorrect file, click the “Cancel” button_
    5. Otherwise, select a graph type from the drop-down menu (bar graph, line graph, or scatter plot) and then click submit
 
 **B. Creating a new graph:**
