@@ -6,7 +6,7 @@
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Saving-Data">IV. Saving Data</a>
 
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#vi-data-sonification">VI. Data Sonification</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Sonification">VI. Data Sonification</a>
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#vii-changing-colors">VII. Changing Colors</a>
 
