@@ -1,6 +1,6 @@
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Navigation">I. Navigation</a>
 
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#ii-getting-started">II. Getting Started</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Getting-Started">II. Getting Started</a>
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#iii-editing-data">III. Editing Data</a>
 
