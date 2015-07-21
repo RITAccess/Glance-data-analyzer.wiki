@@ -1,4 +1,4 @@
-<a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#i-navigation">I. Navigation</a>
+<a href="https://github.com/RITAccess/data-analyzer/wiki/Navigation">I. Navigation</a>
 
 <a href="https://github.com/RITAccess/data-analyzer/wiki/Data-Analyzer-Tutorial#ii-getting-started">II. Getting Started</a>
 
