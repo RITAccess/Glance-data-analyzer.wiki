@@ -1,11 +1,11 @@
-A. Loading a graph:
+**A. Loading a graph:**
    1. Navigate to and click the “Load CSV” button
    2. Use the file browser menu to select a .csv file to upload (can only load a .csv file)
    3. A new menu should appear prompting you to choose a graph type.
    4. At this point, if you decide you have uploaded an incorrect file, click the “Cancel” button
-Otherwise, select a graph type from the drop-down menu (bar graph, line graph, or scatter plot) and then click submit
+   5. Otherwise, select a graph type from the drop-down menu (bar graph, line graph, or scatter plot) and then click submit
 
-B. Creating a new graph:
+**B. Creating a new graph:**
    1. Navigate to the “Create New Table” button
    2. At this point, if you decide you do not want to create a new table, click “Cancel”
    3. Choose a graph type from the drop-down menu (bar graph, line graph, or scatter plot)
