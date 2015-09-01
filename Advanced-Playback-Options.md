@@ -3,7 +3,7 @@
    2. For bar graph, this will include “Normal”, “Play by Column”, and “Play Columns as Chords”
    3. For scatter plot, this will include “Normal”, and “Play Regression Line”
 	
-**B. Bar graph- Play by column:**
+**B. Bar graph - Play by column:**
    1. Select “Play by Column” as the play mode for bar graph
    2. Choose a column to play from the new column selector in the audio settings panel
    3. Click the “Play” button and hear just the selected column for each row in the order of rows
