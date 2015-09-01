@@ -1,4 +1,4 @@
-### Welcome to Data Analyzer
+### Welcome to Glance
 
 This web application was designed to help analyze data through graphs, calculated values, and sound. Here's a quick look at how to use the application:
 
