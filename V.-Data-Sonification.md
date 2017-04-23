@@ -5,6 +5,9 @@
    4. Next, select an instrument. This instrument will be used to play your data (Safari users will be limited to a small number of instruments due to the browser’s audio incompatibilities)
    5. Finally, click the “Play” button  to play the sonic representation of your data. Screen reader will read “Play Toggle”
 
+   6. Please note that only values up to 100,000 are currently supported. Higher numbers may work, but are not officially 
+      supported.
+
 **B. Pause playback:**
    1. To pause audio while it is playing, click the “Pause” button  screen reader will read “Pause Toggle”
    2. After audio is paused, resume it with the “Play” button 
